@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js"></script>
+</head>
+
+<body>
+    <header>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+            <span class="hamburger"></span>
+        </button>
+        <nav role="navigation" class="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Home</h1>
+            <p>Welcome to my portfolio.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                👋 Hi, I'm Gabriel — a software developer with 3 years of experience building modern web applications.
+            </p>
+
+            <p>
+                I specialize in JavaScript, with strong expertise in React for creating dynamic, responsive user
+                interfaces and Node.js for developing robust, scalable back-end systems. My focus is on writing clean,
+                efficient code and crafting intuitive digital experiences that solve real-world problems.
+            </p>
+
+            <p>
+                I enjoy working on projects that challenge me to learn new technologies and push my problem-solving
+                skills further. Whether it’s front-end design, back-end logic, or full-stack architecture, I take pride
+                in delivering high-quality solutions from concept to deployment.
+            </p>
+
+            <p>
+                When I’m not coding, you’ll probably find me exploring new tech trends, improving my craft, or
+                contributing to personal projects that help me grow as a developer.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-filters" role="toolbar" aria-label="Project filters">
+                <button class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+                <button class="filter-btn" data-category="frontend" aria-pressed="false">Frontend</button>
+                <button class="filter-btn" data-category="backend" aria-pressed="false">Backend</button>
+            </div>
+            
+            <div class="project-container" role="list">
+                <article class="project" data-category="frontend" aria-labelledby="proj1-title" role="listitem">
+                    <figure>
+                        <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg"
+                            alt="Task Manager application interface showing task list and completion status" 
+                            width="320" height="180" class="lightbox-image">
+                        <figcaption>
+                            <h3 id="proj1-title">Project One — Task Manager</h3>
+                            <p>A single-page task manager demonstrating client-side state management and a responsive UI.</p>
+                        </figcaption>
+                    </figure>
+                    <p><a href="#" aria-label="Learn more about Task Manager project">View project</a></p>
+                </article>
+
+                <article class="project" data-category="backend" aria-labelledby="proj2-title" role="listitem">
+                    <figure>
+                        <img src="https://media.istockphoto.com/id/661805664/ja/%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%88/%E8%82%96%E5%83%8F%E5%B9%B8%E3%81%9B%E3%81%AA%E5%A5%B3%E6%80%A7.jpg?s=1024x1024&w=is&k=20&c=IvaF2NC86QDn6Nrq0j8qFVxwdXZ0JnGWhbmJOhuwK4w="
+                            alt="API Service architecture diagram showing authentication flow" 
+                            width="320" height="180" class="lightbox-image">
+                        <figcaption>
+                            <h3 id="proj2-title">Project Two — API Service</h3>
+                            <p>A Node.js API service example with authentication and tests showcasing backend best practices.</p>
+                        </figcaption>
+                    </figure>
+                    <p><a href="#" aria-label="Learn more about API Service project">View project</a></p>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Lightbox -->
+            <!-- Lightbox -->
+            <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+                <img src="" alt="" class="lightbox-content">
+                <div class="lightbox-caption" role="status" aria-live="polite"></div>
+            </div>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>JavaScript</li>
+                <li>C#</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>C++</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+            <p>&copy; 2025 Portfolio. Built with accessibility in mind.</p>
+        </footer>
+</body>
+
+</html>
